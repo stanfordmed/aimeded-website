@@ -5,11 +5,11 @@ import { Link } from "react-router-dom";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const features = [
-  { icon: Zap, title: "Lightning Demos: AI Tools for Medical Education", desc: "Carl Preiksaitis, MD · Mitra Alikhani, BSN, RN · Andrew Berg, MD · Sharon Chen, MD · Aydin Zahedivash, MD, MBA and more.", link: "/learn", tag: "Video", external: "https://youtu.be/R8B8k9NLtTc" },
-  { icon: Video, title: "Framing the Landscape: What AI Means for Medicine", desc: "Jonathan Chen, MD, PhD explores what AI means for the future of medicine at the 2025 Symposium.", link: "/learn", tag: "Video", external: "https://youtu.be/JRc03UJR4TY" },
+  { icon: Video, title: "Keynote: Applied Intelligence", desc: "Laurah Turner, PhD (University of Cincinnati) delivers the keynote at the 2026 AI in Medical Education Symposium.", link: "/learn", tag: "Video", external: "https://www.youtube.com/watch?v=SyH5oayZ7F0&list=PLB1ySg2JCa5A&index=2" },
+  { icon: Zap, title: "Debate: Should GME Trainees Be Using Ambient Scribes?", desc: "Tracy Rydel, MD and Leonardo Aliaga, MD argue both sides, moderated by Bethel Mieso, MD, at the 2026 Symposium.", link: "/learn", tag: "Video", external: "https://www.youtube.com/watch?v=83w5dfRJ5To&list=PLB1ySg2JCa5A&index=6" },
+  { icon: Cpu, title: "Stanford's AI Curriculum: Structure, Touchpoints & Open-Access Tools", desc: "Aydin Zahedivash, MD, MBA · Vishnu Ravi, MD · Shivam Vedak, MD, MBA walk through Stanford's AI curriculum at the 2026 Symposium.", link: "/learn", tag: "Video", external: "https://www.youtube.com/watch?v=JbToGfa68DQ&list=PLB1ySg2JCa5A&index=4" },
   { icon: FileText, title: "Using AI to Learn Medicine", desc: "A session for first-year Stanford medical students on using AI to enhance learning and clinical reasoning responsibly.", link: "/learn", tag: "Document", external: "https://med.stanford.edu/content/dam/sm/ai-in-meded/documents/Using%20AI%20to%20Learn%20Medicine_September%202025.pdf" },
   { icon: Wrench, title: "AI in Clinical Practice: A Curriculum", desc: "An evidence-informed, modular curriculum outline providing foundational knowledge, clinical integration skills, and ethical-legal frameworks.", link: "/learn", tag: "Document", external: "https://med.stanford.edu/content/dam/sm/ai-in-meded/documents/AI%20Curriculum--Module%20List.pdf" },
-  { icon: Cpu, title: "Workshop: Basics of LLMs & Prompt Engineering", desc: "Shivam Vedak, MD, MBA and Dong-han Yao, MD lead a hands-on workshop on large language models and prompt engineering.", link: "/learn", tag: "Workshop", external: "https://youtu.be/xlMon7sXGig" },
 ];
 
 const FeaturedCarousel = () => {

@@ -69,8 +69,8 @@ const curriculumTeam = [
   { name: "Aydin Zahedivash, MD, MBA", title: "Fellow in Pediatrics / Clinical Informatics; AI Curriculum Development Team Lead" },
   { name: "Alaa Youssef, PhD", title: "Affiliate, Integrative Biomedical Imaging Informatics at Stanford (IBIIS)" },
   { name: "Vishnu Ravi, MD", title: "Clinical Assistant Professor, Medicine — Primary Care and Population Health; Technology Architect, Stanford Medicine Catalyst" },
-  { name: "Gabriel Tse, MD, MS", title: "Clinical Assistant Professor, Pediatrics" },
-  { name: "Shivam Vedak, MD", title: "Clinical Assistant Professor, Medicine; Associate Director for Artificial Intelligence in Medical Education" },
+  { name: "Gabriel Tse, MBChB, MS", title: "Clinical Assistant Professor, Pediatrics" },
+  { name: "Shivam Vedak, MD, MBA", title: "Clinical Assistant Professor, Medicine; Associate Director for Artificial Intelligence in Medical Education" },
   { name: "Dong-han Yao, MD", title: "Clinical Assistant Professor, Emergency Medicine; Associate Director for Artificial Intelligence in Medical Education" },
   { name: "Bethel Mieso, MD", title: "Fellow in Pediatrics / Clinical Informatics" },
 ];

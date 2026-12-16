@@ -25,7 +25,7 @@ const learningModules: { title: string; url: string; authors: string; descriptio
   {
     title: "Explore AI Diagnostic Performance",
     url: "https://stanfordmed.github.io/aimeded/ai-evaluation/",
-    authors: "Vishnu Ravi, MD · Alaa Youssef, PhD · Aydin Zahedivash, MD, MBA · Gabriel Tse, MD · Jonathan Chen, MD, PhD",
+    authors: "Vishnu Ravi, MD · Alaa Youssef, PhD · Aydin Zahedivash, MD, MBA · Gabriel Tse, MBChB, MS · Jonathan Chen, MD, PhD",
     description:
       "An interactive tutorial on interpreting AI diagnostic performance metrics. Using a chest X-ray pneumonia detection example, learn how threshold adjustments affect sensitivity, specificity, and predictive values across different clinical scenarios.",
   },
@@ -205,7 +205,7 @@ const partners = [
 
 const Learn = () => (
   <main className="container py-24 max-w-4xl">
-    <h1 className="text-4xl font-bold font-serif mb-2">Resources</h1>
+    <h1 className="text-4xl font-bold font-serif mb-2">Learn</h1>
     <p className="text-lg text-muted-foreground mb-12">
       Courses, workshops, and resources for students, educators, and clinicians looking to build AI competencies. Don&apos;t see what you&apos;re looking for? Submit an idea for an educational module{" "}
       <a
