@@ -15,7 +15,7 @@ const Footer = () =>
           <Link to="/learn" className="hover:text-foreground transition-colors">Learn</Link>
           <Link to="/get-involved" className="hover:text-foreground transition-colors">Get Involved</Link>
         </nav>
-        <p className="text-xs text-muted-foreground">© 2026 Stanford University</p>
+        <p className="text-xs text-muted-foreground">© {new Date().getFullYear()} Stanford University</p>
       </div>
     </div>
   </footer>;
